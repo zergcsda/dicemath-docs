@@ -1,0 +1,52 @@
+# Dice Math 3D: Kids Arithmetic
+
+> Dice Math 3D turns daily kids arithmetic and mental math practice into a tactile 3D tabletop dice game. Roll 1 to 6 realistic 3D dice to decide how many questions come next, with Grade 1–9 presets, voice-read questions, automatic Mistakes Book, Parental Gate, and full offline privacy on iPhone, iPad, and Apple Watch.
+
+## Overview
+
+- **App Name**: Dice Math 3D: Kids Arithmetic (Dice Math 3D 骰子口算)
+- **Category**: Education
+- **Platforms**: iOS, iPadOS, watchOS
+- **Pricing**: Free to download
+- **Official Website**: https://dicemath.keepsub.com/
+- **App Store**: https://apps.apple.com/app/id6756576717
+- **Support Contact**: support@keepsub.com
+- **Publisher**: KeepSub
+
+## Key Features
+
+- Roll 1 to 6 realistic 3D dice by tapping or shaking to set round length
+- Addition, subtraction, multiplication, division, and times tables (1- to 4-digit numbers)
+- One-tap presets for Grades 1 to 9 plus Parental Gate for custom settings
+- Voice-read questions in 18 languages, crisp sound effects, and large tactile keypad
+- Automatic Mistakes Book and accuracy/speed History
+- Free to download, 100% offline, no account required, privacy-first
+
+## Frequently Asked Questions
+
+### What grades is Dice Math 3D built for?
+Dice Math 3D includes one-tap presets for Grades 1 through 9, covering addition, subtraction, multiplication, division, and times tables with customizable 1- to 4-digit numbers.
+
+### Does Dice Math 3D work offline without an account?
+Yes. Dice Math 3D works completely offline with no account required. All settings, history, and the Mistakes Book stay locally on the device.
+
+### Does Dice Math 3D support Apple Watch and voice reading?
+Yes. It supports iPhone, iPad, and independent Apple Watch practice, with voice-read questions across 18 global languages.
+
+## Official Pages
+
+- [Home (English)](https://dicemath.keepsub.com/)
+- [主页 (中文)](https://dicemath.keepsub.com/index_zh.html)
+- [Support](https://dicemath.keepsub.com/support.html)
+- [Privacy Policy](https://dicemath.keepsub.com/privacy.html)
+- [App Store](https://apps.apple.com/app/id6756576717)
+
+## More Apps & Sites by KeepSub
+
+- [DualShot](https://dualshot.keepsub.com/) — Front and back dual-camera video & photo recorder (iOS & Android)
+- [TimeCube](https://timecube.keepsub.com/) — Gamified Pomodoro focus timer, habit tracker & collectible cards (iOS, iPad, Apple Watch)
+- [Dice Math 3D](https://dicemath.keepsub.com/) — 3D tabletop dice arithmetic practice for Grades 1–9 (iOS, iPad, Apple Watch)
+- [headsup: Tilt & Guess](https://headsup.keepsub.com/) — Offline forehead word-guessing party game with 26 decks (iOS)
+- [Lumina](https://lumina.keepsub.com/) — 9 offline pixel-art arcade & puzzle games in one app (iOS & iPad)
+- [Tithe of Ash](https://titheofash.keepsub.com/) — Offline gothic pixel-art action RPG (iOS & iPad)
+- [AI 创业雷达 (FounderRadar)](https://aihot.keepsub.com/) — Curated daily AI & indie founder intelligence
